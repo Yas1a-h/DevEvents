@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DevEvents.API/DevEvents.API.csproj" />
+  <Project Path="DevEvents.Application/DevEvents.Application.csproj" />
+  <Project Path="DevEvents.Domain/DevEvents.Domain.csproj" />
+  <Project Path="DevEvents.Infrastructure/DevEvents.Infrastructure.csproj" />
+  <Project Path="DevEvents.Tests/DevEvents.Tests.csproj" />
+</Solution>

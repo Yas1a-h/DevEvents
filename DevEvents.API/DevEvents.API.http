@@ -1,0 +1,140 @@
+@DevEvents.API_HostAddress = http://localhost:5102
+@AuthToken = paste-jwt-token-here
+@AdminToken = paste-admin-jwt-token-here
+@UserId = paste-user-id-here
+@EventId = paste-event-id-here
+@RegistrationId = paste-registration-id-here
+
+POST {{DevEvents.API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "owner@example.com",
+  "password": "Password123"
+}
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "owner@example.com",
+  "password": "Password123"
+}
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/auth/me
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/dashboard/summary
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/events?search=dev&location=warsaw&onlyAvailable=true&sortBy=date
+Accept: application/json
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/publish
+Authorization: Bearer {{AuthToken}}
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/cancel
+Authorization: Bearer {{AuthToken}}
+Content-Type: application/json
+
+{
+  "reason": "Venue is unavailable"
+}
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/events
+Authorization: Bearer {{AuthToken}}
+Content-Type: application/json
+
+{
+  "title": "DevEvents Meetup",
+  "description": "Architecture, ASP.NET and testing",
+  "date": "2026-04-01T18:00:00Z",
+  "location": "Warsaw",
+  "capacity": 2
+}
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/events/mine
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/participants
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+PATCH {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/participants/{{RegistrationId}}
+Authorization: Bearer {{AuthToken}}
+Content-Type: application/json
+
+{
+  "status": 0
+}
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/register
+Authorization: Bearer {{AuthToken}}
+
+###
+
+DELETE {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/register
+Authorization: Bearer {{AuthToken}}
+
+###
+
+POST {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/bookmark
+Authorization: Bearer {{AuthToken}}
+
+###
+
+DELETE {{DevEvents.API_HostAddress}}/api/events/{{EventId}}/bookmark
+Authorization: Bearer {{AuthToken}}
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/bookmarks/mine
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/registrations/mine
+Authorization: Bearer {{AuthToken}}
+Accept: application/json
+
+###
+
+GET {{DevEvents.API_HostAddress}}/api/users
+Authorization: Bearer {{AdminToken}}
+Accept: application/json
+
+###
+
+PATCH {{DevEvents.API_HostAddress}}/api/users/{{UserId}}/role
+Authorization: Bearer {{AdminToken}}
+Content-Type: application/json
+
+{
+  "role": 1
+}

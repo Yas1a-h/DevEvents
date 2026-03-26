@@ -1,0 +1,11 @@
+C:\Users\yaros\DevEvents\DevEvents.Domain\bin\Debug\net10.0\DevEvents.Domain.deps.json
+C:\Users\yaros\DevEvents\DevEvents.Domain\bin\Debug\net10.0\DevEvents.Domain.dll
+C:\Users\yaros\DevEvents\DevEvents.Domain\bin\Debug\net10.0\DevEvents.Domain.pdb
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.AssemblyInfoInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.AssemblyInfo.cs
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.csproj.CoreCompileInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.dll
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\refint\DevEvents.Domain.dll
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\DevEvents.Domain.pdb
+C:\Users\yaros\DevEvents\DevEvents.Domain\obj\Debug\net10.0\ref\DevEvents.Domain.dll

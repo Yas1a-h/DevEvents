@@ -1,0 +1,344 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yaros\\DevEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\devevents.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\devevents.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\bookmarkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\bookmarkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|c:\\users\\yaros\\devevents\\devevents.domain\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|solutionrelative:devevents.domain\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C586DA-1E88-60FE-2482-3E16A2641C1C}|DevEvents.Application\\DevEvents.Application.csproj|c:\\users\\yaros\\devevents\\devevents.application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C586DA-1E88-60FE-2482-3E16A2641C1C}|DevEvents.Application\\DevEvents.Application.csproj|solutionrelative:devevents.application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|c:\\users\\yaros\\devevents\\devevents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E2280B-DB2B-E3A9-568A-1CE894642BB9}|DevEvents.API\\DevEvents.API.csproj|solutionrelative:devevents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C586DA-1E88-60FE-2482-3E16A2641C1C}|DevEvents.Application\\DevEvents.Application.csproj|c:\\users\\yaros\\devevents\\devevents.application\\devevents.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9C586DA-1E88-60FE-2482-3E16A2641C1C}|DevEvents.Application\\DevEvents.Application.csproj|solutionrelative:devevents.application\\devevents.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|c:\\users\\yaros\\devevents\\devevents.infrastructure\\deveventsdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|solutionrelative:devevents.infrastructure\\deveventsdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|c:\\users\\yaros\\devevents\\devevents.infrastructure\\devevents.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|solutionrelative:devevents.infrastructure\\devevents.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|c:\\users\\yaros\\devevents\\devevents.domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|solutionrelative:devevents.domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|c:\\users\\yaros\\devevents\\devevents.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|solutionrelative:devevents.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|c:\\users\\yaros\\devevents\\devevents.domain\\devevents.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F4DB517-7A1F-A397-8640-C15DC14F9725}|DevEvents.Domain\\DevEvents.Domain.csproj|solutionrelative:devevents.domain\\devevents.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|c:\\users\\yaros\\devevents\\devevents.infrastructure\\deveventsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B1B5AE-DB65-91E2-61EA-263DD14E32F5}|DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj|solutionrelative:devevents.infrastructure\\deveventsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\README.md",
+              "RelativeDocumentMoniker": "DevEvents.API\\README.md",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\README.md",
+              "RelativeToolTip": "DevEvents.API\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-26T12:17:02.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\.gitignore",
+              "RelativeDocumentMoniker": "DevEvents.API\\.gitignore",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\.gitignore",
+              "RelativeToolTip": "DevEvents.API\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-26T12:16:37.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\UsersController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\UsersController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\UsersController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:46:06.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\EventsController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\EventsController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\EventsController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:46:05.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\DashboardController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\DashboardController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:46:04.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookmarksController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\BookmarksController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\BookmarksController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\BookmarksController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\BookmarksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:46:03.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DevEvents.API.csproj",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\DevEvents.API.csproj",
+              "RelativeDocumentMoniker": "DevEvents.API\\DevEvents.API.csproj",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\DevEvents.API.csproj",
+              "RelativeToolTip": "DevEvents.API\\DevEvents.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-18T11:32:17.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\RegistrationsController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\RegistrationsController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\RegistrationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:46:05.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Application\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "DevEvents.Application\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Application\\Services\\JwtService.cs",
+              "RelativeToolTip": "DevEvents.Application\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T11:26:26.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DevEventsDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEventsDbContextFactory.cs",
+              "RelativeDocumentMoniker": "DevEvents.Infrastructure\\DevEventsDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEventsDbContextFactory.cs",
+              "RelativeToolTip": "DevEvents.Infrastructure\\DevEventsDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:45:08.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Program.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Program.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Program.cs",
+              "RelativeToolTip": "DevEvents.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:31:21.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\appsettings.json",
+              "RelativeDocumentMoniker": "DevEvents.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\appsettings.json",
+              "RelativeToolTip": "DevEvents.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T11:30:51.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\Registration.cs",
+              "RelativeDocumentMoniker": "DevEvents.Domain\\Registration.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\Registration.cs",
+              "RelativeToolTip": "DevEvents.Domain\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:24:29.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "DevEvents.API\\Controller\\AuthController.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.API\\Controller\\AuthController.cs",
+              "RelativeToolTip": "DevEvents.API\\Controller\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T11:33:09.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DevEvents.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Application\\DevEvents.Application.csproj",
+              "RelativeDocumentMoniker": "DevEvents.Application\\DevEvents.Application.csproj",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Application\\DevEvents.Application.csproj",
+              "RelativeToolTip": "DevEvents.Application\\DevEvents.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-18T11:25:43.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\Event.cs",
+              "RelativeDocumentMoniker": "DevEvents.Domain\\Event.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\Event.cs",
+              "RelativeToolTip": "DevEvents.Domain\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:24:25.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\User.cs",
+              "RelativeDocumentMoniker": "DevEvents.Domain\\User.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\User.cs",
+              "RelativeToolTip": "DevEvents.Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:24:09.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DevEvents.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\DevEvents.Domain.csproj",
+              "RelativeDocumentMoniker": "DevEvents.Domain\\DevEvents.Domain.csproj",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Domain\\DevEvents.Domain.csproj",
+              "RelativeToolTip": "DevEvents.Domain\\DevEvents.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-17T11:23:55.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DevEvents.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj",
+              "RelativeToolTip": "DevEvents.Infrastructure\\DevEvents.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-17T11:20:19.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DevEventsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEventsDbContext.cs",
+              "RelativeDocumentMoniker": "DevEvents.Infrastructure\\DevEventsDbContext.cs",
+              "ToolTip": "C:\\Users\\yaros\\DevEvents\\DevEvents.Infrastructure\\DevEventsDbContext.cs",
+              "RelativeToolTip": "DevEvents.Infrastructure\\DevEventsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:20:50.73Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

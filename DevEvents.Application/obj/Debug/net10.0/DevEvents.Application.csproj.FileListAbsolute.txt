@@ -1,0 +1,15 @@
+C:\Users\yaros\DevEvents\DevEvents.Application\bin\Debug\net10.0\DevEvents.Application.deps.json
+C:\Users\yaros\DevEvents\DevEvents.Application\bin\Debug\net10.0\DevEvents.Application.dll
+C:\Users\yaros\DevEvents\DevEvents.Application\bin\Debug\net10.0\DevEvents.Application.pdb
+C:\Users\yaros\DevEvents\DevEvents.Application\bin\Debug\net10.0\DevEvents.Domain.dll
+C:\Users\yaros\DevEvents\DevEvents.Application\bin\Debug\net10.0\DevEvents.Domain.pdb
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.csproj.AssemblyReference.cache
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.AssemblyInfoInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.AssemblyInfo.cs
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.csproj.CoreCompileInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvent.C0BC6CA8.Up2Date
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.dll
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\refint\DevEvents.Application.dll
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\DevEvents.Application.pdb
+C:\Users\yaros\DevEvents\DevEvents.Application\obj\Debug\net10.0\ref\DevEvents.Application.dll

@@ -1,0 +1,17 @@
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Infrastructure.deps.json
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Infrastructure.runtimeconfig.json
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Infrastructure.dll
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Infrastructure.pdb
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Domain.dll
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\bin\Debug\net10.0\DevEvents.Domain.pdb
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.AssemblyInfo.cs
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvent.F226944B.Up2Date
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.dll
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\refint\DevEvents.Infrastructure.dll
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.pdb
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\DevEvents.Infrastructure.genruntimeconfig.cache
+C:\Users\yaros\DevEvents\DevEvents.Infrastructure\obj\Debug\net10.0\ref\DevEvents.Infrastructure.dll
